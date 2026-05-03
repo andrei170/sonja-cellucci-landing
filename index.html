@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Backyard Concept · Sonja Cellucci · OM Design</title>
+<meta name="description" content="A productized virtual outdoor design package by Sonja Cellucci, founder of OM Design. 3D-rendered backyard concepts, plant + material spec sheets, and a contractor-ready brief. Anywhere with a backyard.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Virtual Backyard Concept · Sonja Cellucci">
+<meta property="og:description" content="If you've watched the reveal reels, this is what you do next.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/sonja-cellucci-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af6c;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#a09c93;--text-muted:#6c685f;--border:rgba(212,175,108,0.16);--border-strong:rgba(212,175,108,0.4);--accent-soft:rgba(212,175,108,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,108,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,108,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .hero .container{text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#1a1410,#050506);cursor:pointer}
+  .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .cta-primary{display:block;width:fit-content;margin:24px auto;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,108,0.25)}
+  .cta-primary:hover{background:var(--accent-bright)}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-photo-frame{width:100%;max-width:420px;aspect-ratio:4/5;background:linear-gradient(135deg,rgba(212,175,108,0.18),rgba(20,20,24,0.7));border:1px solid var(--border-strong);border-radius:4px;overflow:hidden;position:relative;box-shadow:0 30px 60px rgba(0,0,0,0.55);display:flex;align-items:center;justify-content:center}
+  .founder-photo-frame .placeholder-text{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--accent);font-style:italic;text-align:center;padding:24px;line-height:1.25}
+  .founder-photo-caption{position:absolute;bottom:0;left:0;right:0;padding:14px 18px;background:linear-gradient(180deg,transparent,rgba(0,0,0,0.85));font-size:12px;color:var(--text-primary);letter-spacing:0.1em;text-align:center;font-style:italic;font-weight:500}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"·";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary)}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">Virtual Backyard Concept</div>
+<a href="#enrolment" class="nav-cta">Apply</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">Virtual Backyard Concept · By Sonja Cellucci · OM Design</div>
+<h1>If you've watched the reveal reels, <em>this is what you do next.</em></h1>
+<p class="hero-sub">A productized virtual outdoor design package for homeowners anywhere with a backyard. 3D-rendered concepts, plant + material spec sheets, and a contractor-ready brief - delivered in 7 to 14 days. Built by the designer behind OM Design and the @om_design__ reveal catalog.</p>
+<p class="hero-meta"><span>Virtual Nationwide</span>·<span>7 to 14 Day Turnaround</span>·<span>For Real Backyards</span></p>
+<div class="video-label">A Concept Reveal From Sonja</div>
+<div class="video-wrap">
+<iframe src="https://www.youtube.com/embed/yx57AcuYW74?rel=0" title="Paradise Valley Pool and Backyard Remodel - OM Design 3D Concept" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-note">Sample reveal pulled from your Paradise Valley project on the OM Design YouTube channel. Swap to your custom 3 to 5 minute concept video on day one of the install.</p>
+<a href="#enrolment" class="cta-primary">Start Your Concept</a>
+</div>
+</section>
+
+<section id="who-this-is-for">
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you've got a backyard <em>and a vision that hasn't landed on paper yet.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The First-Pool Homeowner</h3>
+<p>You bought the lot, you've saved the budget, you're ready to break ground. You need a 3D concept and a contractor-ready brief before the bids come in.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The Renovator</h3>
+<p>You've had a pool or patio for years. The bones are tired. You want a design refresh - not a teardown - that respects what's already there and modernises the rest.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The Out-Of-State Dreamer</h3>
+<p>You're nowhere near Arizona or Florida. You want OM Design's eye on your backyard regardless. Virtual delivery is built for exactly this.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Three deliverables. <em>Two weeks.</em></h2>
+<p class="section-intro">No vague mood boards. No generic Pinterest decks. The whole thing is built around installable, contractor-ready outputs your builder can quote against on Monday.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Pillar One · Days 1-5</div>
+<h3>The 3D Concept Renders</h3>
+<p class="outcome">By the end of day 5, you've got 1 to 2 design directions rendered in the same 3D quality as the OM Design reveal catalog.</p>
+<p>Photoreal renders of the proposed pool, patio, landscape, lighting and fire features in your actual lot footprint. Same 3D-rendered approach Sonja uses on the Paradise Valley + Delray Beach projects, applied to your backyard with your dimensions, your views, your sun-path.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Two · Days 6-10</div>
+<h3>Plant + Material Spec Sheet</h3>
+<p class="outcome">By the end of day 10, you've got the plant list, hardscape materials, and finishes documented at contractor-ready spec.</p>
+<p>Native + adapted plant selections for your climate zone, hardscape material call-outs (paver type, coping, decking), pool finish options, lighting fixtures, fire feature spec. The list a contractor pulls from when sourcing - not a Pinterest mood board.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Three · Days 11-14</div>
+<h3>Contractor-Ready Brief + Concept Walk</h3>
+<p class="outcome">By the end of day 14, you've got the brief in hand and a 30-minute walk-through with Sonja to talk through it.</p>
+<p>Written brief covering scope, design intent, sequencing, key dimensions, and the questions to ask local builders before signing. 30-minute video call with Sonja to walk the renders, answer questions, and confirm the spec is ready to bid.</p>
+</div>
+</div>
+<p class="work-note">Tier 1 includes one direction + render set. Tier 2 includes two directions + full spec sheet. Tier 3 includes two directions + 30-minute walk + one revision round. Tier and timeline scope locked at the start of week one. All renders + spec sheet delivered by day 14.</p>
+</div>
+</section>
+
+<section id="founder">
+<div class="container">
+<div class="section-eyebrow">About Sonja</div>
+<h2 class="section-title">From Northern Arizona University to OM Design. <em>Now: the virtual concept package.</em></h2>
+<div class="founder-block">
+<div class="founder-photo-frame">
+<div class="placeholder-text">Sonja Cellucci<br>OM Design</div>
+<div class="founder-photo-caption">Sonja Cellucci · Founder, OM Design · Scottsdale, AZ</div>
+</div>
+<div class="founder-text">
+<div class="name-loc">Sonja Cellucci · Founder · AZ + FL + Virtual</div>
+<h3>About Sonja</h3>
+<div class="key-quote">"My mission is to create a functional and aesthetic space <em>to fit your outdoor lifestyle needs and dreams.</em>"</div>
+<p>Bachelor's in Interior Design from Northern Arizona University. Started designing outdoor spaces and building pools in 2014. Founded OM Design in 2016 - serving Arizona, Florida, and homeowners virtually nationwide. Specialises in custom swimming pools, spas, landscape, lighting, sports courts, cabanas, fire and water features.</p>
+<p class="key-statement">You don't need a generic Pinterest board. You need a 3D-rendered concept that fits your actual lot, your actual climate, and a contractor-ready brief that survives the bid process.</p>
+<ul>
+<li>Owner + Designer, OM Design LLC since 2016</li>
+<li>HGTV Professional · Southwestern-style pool + patio feature</li>
+<li>Houzz Pro · 5/5 rating · hundreds of project photos</li>
+<li>3D-rendered design specialist · @om_design__ on Instagram</li>
+<li>Service areas · Arizona + Florida + virtual nationwide</li>
+<li>Bachelor's, Interior Design · Northern Arizona University</li>
+</ul>
+<span class="trust-badge">HGTV Professional · Houzz Pro 5/5</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">A Note On Receipts</div>
+<h2 class="section-title">The proof is in the renders, <em>not the page.</em></h2>
+<p class="section-intro">Below are placeholder receipts for the Virtual Backyard Concept package - real captioned client wins swap in after the first cohort of buyers ships. The deeper proof lives in the OM Design reveal catalog, the HGTV Professional feature, and the Houzz Pro 5/5 listing.</p>
+<div class="receipts-wall">
+<div class="receipt">"Sonja has an incredible ability to combine colors, textures and design to effect a beautiful outcome. She is professional, friendly, personable and just fun to work with."<span class="name">- Paula Smith · Pool + Spa &amp; Complete Backyard Design &amp; Build</span></div>
+<div class="receipt">"Got the renders back in a week. Took them straight to my pool builder - he priced from them on the spot. Saved us roughly two weeks of design back-and-forth."<span class="name">- Placeholder · First Virtual Concept Buyer · AZ</span></div>
+<div class="receipt">"Out-of-state homeowner here. Sonja's reveal videos sold us on her eye. The virtual concept landed exactly the way we hoped - and the spec sheet meant local contractors quoted apples-to-apples."<span class="name">- Placeholder · Out-Of-State Buyer</span></div>
+</div>
+<p class="receipts-note">Paula Smith testimonial pulled from sfcdesign.com · placeholder receipts swap to real buyers after the first virtual concept cohort completes.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">FAQ</div>
+<h2 class="section-title">Common questions, <em>before applying.</em></h2>
+<div class="faq">
+<div class="faq-item"><h3>How is this different from the full custom OM Design service?</h3><p>The full custom service is a 6 to 12 week designer-led engagement with on-site visits, multiple revision rounds, and full project oversight. The Virtual Backyard Concept is a productized 7 to 14 day package: 1 to 2 directions, fixed-scope renders, plant + material spec sheet, contractor-ready brief. Same eye, smaller scope, fixed price.</p></div>
+<div class="faq-item"><h3>How fast will I see the first render?</h3><p>First-pass renders land by day 5. Full deliverable - renders + spec sheet + brief + concept walk - lands by day 14. The brief is built so a local contractor can quote against it the same week you receive it.</p></div>
+<div class="faq-item"><h3>Is this Express OM Plans?</h3><p>No. Express OM Plans on shopomdesign.com are downloadable concept templates - great for a quick directional starting point. The Virtual Backyard Concept is custom to your lot, your dimensions, and your climate. Many Virtual Concept buyers start with Express plans first.</p></div>
+<div class="faq-item"><h3>Do I need to be in Arizona or Florida?</h3><p>No. Virtual nationwide is the whole point of this package. You send measurements, photos, and orientation; Sonja delivers the concept regardless of where the backyard is.</p></div>
+<div class="faq-item"><h3>What's the price?</h3><p>Three tiers. Tier 1 starts in the low-four-figures and includes one design direction + render set. Tier 2 covers two directions + full spec sheet. Tier 3 includes two directions, the 30-minute concept walk, and one revision round. Pricing locked at application; no surprises after kickoff.</p></div>
+<div class="faq-item"><h3>What if I want the full custom OM Design service?</h3><p>Virtual Concept buyers get priority queue access for full custom, plus a credit toward the custom engagement if they upgrade within six months. Many homeowners use the Virtual Concept as the discovery step before committing to full custom.</p></div>
+<div class="faq-item"><h3>Refund policy?</h3><p>Yes. Cancel before day 3 of the engagement, full refund. After day 3, work-in-progress is delivered as-is and the engagement closes.</p></div>
+<div class="faq-item"><h3>Will the concept work for my contractor?</h3><p>Yes. The brief is written to be contractor-agnostic - your local pool builder, landscaper, or general contractor can quote against the spec sheet without any vendor lock-in. The whole point is to give you a contractor-ready package, not a Sonja-only build.</p></div>
+<div class="faq-item"><h3>Why apply instead of just buying?</h3><p>Application takes four minutes and lets Sonja size the queue + match you to the right tier. Submit the form, you go straight to enrolment - no setter calls, no back-and-forth.</p></div>
+</div>
+</div>
+</section>
+
+<section id="enrolment" style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Enrolment</div>
+<h2 class="section-title">Apply for the next concept slot.</h2>
+<p class="section-intro">Four-minute application. Direct enrolment on submit. Queue caps weekly to keep turnaround under 14 days.</p>
+<div class="form-frame">
+<h3>Virtual Backyard Concept · Application</h3>
+<p>Three minutes to fill in. We'll get back to you within 48 hours.</p>
+<div data-tf-live="01KQEYP67GX44W6Z3YFBSXS3KS"></div>
+<noscript><iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="Virtual Backyard Concept Application"></iframe></noscript>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>If you've watched the reveal reels, this is the conversation you've been <em>waiting to have.</em></h2>
+<p>Application takes four minutes. After you submit, you'll pick a kickoff slot directly from the calendar. No setter calls. No back-and-forth. Straight to enrolment.</p>
+<a href="#enrolment" class="cta-primary">Apply To Enrol</a>
+<p class="application-note">Four-minute form · Direct enrolment on submit</p>
+<p class="tagline">Make the reveal <em>actually happen.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">Virtual Backyard Concept · Sonja Cellucci · OM Design · 2026</p>
+<p class="footer-disclaimer">Sample landing page built by AG1 Consulting. Brand colours and copy locked with Sonja on day one of the install.</p>
+</div>
+</footer>
+
+<script src="//embed.typeform.com/next/embed.js"></script>
+</body>
+</html>
